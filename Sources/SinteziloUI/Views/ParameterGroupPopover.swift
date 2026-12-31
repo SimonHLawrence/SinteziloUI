@@ -19,20 +19,21 @@ public struct ParameterGroupPopover: View {
         Button(viewModel.title) {
           showingPopover = true
         }
+        .controlSize(.large)
         .frame(width: Geometry.controlSize.width, height: Geometry.controlSize.height)
         .popover(isPresented: $showingPopover) {
           ParameterGroup(viewModel: viewModel)
-            .padding(8)
+            .padding()
         }
       }
     }
     .padding([.leading, .trailing])
-    .overlay {
-      RoundedRectangle(cornerSize: CGSize(width: 8, height: 8))
-        .stroke(lineWidth: 1)
-        .foregroundColor(.gray)
-        .padding(EdgeInsets(top: -2, leading: 4, bottom: -2, trailing: 8))
-    }
+//    .overlay {
+//      RoundedRectangle(cornerSize: CGSize(width: 8, height: 8))
+//        .stroke(lineWidth: 1)
+//        .foregroundColor(.gray)
+//        .padding(EdgeInsets(top: -2, leading: 4, bottom: -2, trailing: 8))
+//    }
   }
 
   public init(showingPopover: Bool = false, viewModel: ParameterGroupViewModel) {

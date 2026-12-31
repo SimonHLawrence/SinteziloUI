@@ -27,12 +27,12 @@ public struct ParameterGroup: View {
       }
     }
     .padding([.leading, .trailing])
-    .overlay {
-      RoundedRectangle(cornerSize: CGSize(width: 8, height: 8))
-        .stroke(lineWidth: 1)
-        .foregroundColor(.gray)
-        .padding(EdgeInsets(top: -2, leading: 4, bottom: -2, trailing: 8))
-    }
+//    .overlay {
+//      RoundedRectangle(cornerSize: CGSize(width: 8, height: 8))
+//        .stroke(lineWidth: 1)
+//        .foregroundColor(.gray)
+//        .padding(EdgeInsets(top: -2, leading: 4, bottom: -2, trailing: 8))
+//    }
   }
 
   public init(viewModel: ParameterGroupViewModel) {
